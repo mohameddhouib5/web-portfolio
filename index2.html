@@ -14,18 +14,18 @@
   </head>
   <body class="portfolio-page">
     <header class="portfolio-header">
-      <a class="brand-mark" href="#home" aria-label="Mohamed Dhouib, home">MD</a>
       <nav class="portfolio-nav" aria-label="Portfolio sections">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" data-view="home">Home</a>
+        <a href="#about" data-view="about">About</a>
+        <a href="#research" data-view="research">Research</a>
+        <a href="#publications" data-view="publications">Publications</a>
+        <a href="#experience" data-view="experience">Experience</a>
+        <a href="#contact" data-view="contact">Contact</a>
       </nav>
     </header>
 
     <main class="portfolio-main">
-      <section class="portfolio-hero" id="home">
+      <section class="portfolio-hero portfolio-panel" id="home" data-portfolio-view="home">
         <img
           class="portrait"
           src="images/photo.jpg"
@@ -35,8 +35,7 @@
           <p class="eyebrow">Sfax, Tunisia · Speech and Language Technology</p>
           <h1>Mohamed Dhouib</h1>
           <p class="hero-summary">
-            NLP and AI graduate researching neural speech synthesis for
-            low-resource languages, with a focus on Tunisian Arabic.
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nobis facilis repellendus modi dolorem accusantium? Accusamus molestiae aperiam ipsam ad qui illum maiores officia, tempora quasi et corrupti nesciunt reiciendis omnis!
           </p>
           <button class="cv-button" id="open-cv" type="button">View my CV</button>
           <div class="social-links" aria-label="Contact links">
@@ -95,54 +94,45 @@
         </div>
       </section>
 
-      <section class="portfolio-section" id="about">
+      <section class="portfolio-section portfolio-panel" id="about" data-portfolio-view="about" hidden>
         <p class="section-kicker">01 · About</p>
         <h2>About me</h2>
         <p>
-          I hold a master's degree in Natural Language Processing and Artificial
-          Intelligence and am based in Sfax, Tunisia. My work focuses on neural
-          text-to-speech for low-resource languages and dialects, especially
-          Tunisian Arabic. I am interested in pursuing doctoral research in
-          speech technologies.
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+          ad minim veniam, quis nostrud exercitation ullamco laboris.
         </p>
       </section>
 
-      <section class="portfolio-section" id="research">
+      <section class="portfolio-section portfolio-panel" id="research" data-portfolio-view="research" hidden>
         <p class="section-kicker">02 · Research</p>
         <h2>Research interests and projects</h2>
         <div class="portfolio-card-grid">
           <article class="portfolio-card">
-            <h3>Master's thesis</h3>
+            <h3>Lorem ipsum</h3>
             <p>
-              Predicting adaptation quality for low-resource languages by
-              reusing pretrained speech synthesis models under data and
-              computational constraints, with an application to Tunisian Arabic.
-              Six architectures were compared on the TunArTTS corpus.
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </p>
           </article>
           <article class="portfolio-card">
-            <h3>TunTTS quality predictor</h3>
+            <h3>Lorem ipsum dolor</h3>
             <p>
-              Try the
-              <a
-                href="https://mohameddhouib-tuntts-predictor.hf.space"
-                target="_blank"
-                rel="noopener noreferrer"
-              >TunTTS quality predictor</a>
-              demonstration.
+              Ut enim ad minim veniam, quis nostrud exercitation ullamco
+              laboris nisi ut aliquip ex ea commodo consequat.
             </p>
           </article>
           <article class="portfolio-card">
-            <h3>Topics of interest</h3>
+            <h3>Lorem ipsum sit amet</h3>
             <p>
-              Tunisian Arabic diacritization, speech synthesis, and
-              code-switching between Tunisian Arabic and French.
+              Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur.
             </p>
           </article>
         </div>
       </section>
 
-      <section class="portfolio-section" id="publications">
+      <section class="portfolio-section portfolio-panel" id="publications" data-portfolio-view="publications" hidden>
         <p class="section-kicker">03 · Publications</p>
         <h2>Publications</h2>
         <article class="portfolio-card">
@@ -155,38 +145,41 @@
         </article>
       </section>
 
-      <section class="portfolio-section" id="experience">
+      <section class="portfolio-section portfolio-panel" id="experience" data-portfolio-view="experience" hidden>
         <p class="section-kicker">04 · Experience and education</p>
         <h2>Experience &amp; education</h2>
         <div class="portfolio-card-grid">
           <article class="portfolio-card">
-            <p class="item-label">Research mobility</p>
-            <h3>LIUM, Le Mans University</h3>
+            <p class="item-label">Lorem ipsum</p>
+            <h3>Lorem ipsum dolor sit amet</h3>
             <p>
-              Research visit with the LST team, supervised by Aghilas Sini and
-              Meysam Shamsi.
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </p>
           </article>
           <article class="portfolio-card">
-            <p class="item-label">2026</p>
-            <h3>Master's in NLP and AI (SINT)</h3>
+            <p class="item-label">Lorem ipsum</p>
+            <h3>Lorem ipsum dolor</h3>
             <p>
-              Faculty of Economics and Management of Sfax. Graduated second in
-              the cohort; master's thesis grade: 17/20.
+              Ut enim ad minim veniam, quis nostrud exercitation ullamco
+              laboris nisi ut aliquip ex ea commodo consequat.
             </p>
           </article>
           <article class="portfolio-card">
-            <h3>Bachelor's degree</h3>
-            <p>Graduated with honors.</p>
+            <h3>Lorem ipsum</h3>
+            <p>
+              Duis aute irure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur.
+            </p>
           </article>
         </div>
         <div class="language-row">
-          <h3>Languages</h3>
-          <p>Tunisian Arabic <span>·</span> French <span>·</span> English</p>
+          <h3>Lorem ipsum</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
         </div>
       </section>
 
-      <section class="portfolio-section contact-section" id="contact">
+      <section class="portfolio-section contact-section portfolio-panel" id="contact" data-portfolio-view="contact" hidden>
         <p class="section-kicker">05 · Contact</p>
         <h2>Let's connect</h2>
         <p>
@@ -200,7 +193,7 @@
     </main>
 
     <footer class="portfolio-footer">
-      <a href="#home">Back to top ↑</a>
+      <a href="#home">Home</a>
       <span>Mohamed Dhouib · Sfax, Tunisia</span>
     </footer>
 
@@ -248,6 +241,7 @@
       </div>
     </dialog>
 
+    <script src="portfolio-nav.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
     <script src="cv-access.js"></script>
   </body>
